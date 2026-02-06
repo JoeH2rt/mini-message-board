@@ -1,0 +1,17 @@
+<!--index.ejs-->
+<html>
+
+<head>
+    <title>Mini Message Board</title>
+</head>
+
+<body>
+    <h1>Welcome to the Mini Message Board</h1>
+    <ul>
+        <% messages.forEach(function(message) { %>
+            <li>
+                <%= message.text %> - <%= message.user %> (<%= message.added %>)
+            </li>
+            <% }); %>
+    </ul>
+</body>
